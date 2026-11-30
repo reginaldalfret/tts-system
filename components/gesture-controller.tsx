@@ -145,7 +145,7 @@ export function GestureController({ enabled, onToggle, onGestureDetected }: Gest
         </div>
 
         {cameraPermission === "pending" && (
-          <Button onClick={startCamera} variant="outline" size="sm">
+          <Button type="button" onClick={startCamera} variant="outline" size="sm">
             <Camera className="mr-2 h-4 w-4" />
             Setup Camera
           </Button>
