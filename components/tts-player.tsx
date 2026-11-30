@@ -215,7 +215,7 @@ export function TTSPlayer({ voiceSettings, environmentSettings }: TTSPlayerProps
 
       <div className="flex flex-wrap items-center gap-2">
         {!isPlaying ? (
-          <Button
+          <Button type="button"
             onClick={speak}
             disabled={!text.trim()}
             className="bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white rounded-full px-4"
@@ -224,7 +224,7 @@ export function TTSPlayer({ voiceSettings, environmentSettings }: TTSPlayerProps
             Speak
           </Button>
         ) : (
-          <Button
+          <Button type="button"
             onClick={pause}
             className="bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-600 hover:to-orange-600 text-white rounded-full px-4"
           >
@@ -234,7 +234,7 @@ export function TTSPlayer({ voiceSettings, environmentSettings }: TTSPlayerProps
         )}
 
         {!isPlaying && progress > 0 && progress < 100 && (
-          <Button
+          <Button type="button"
             onClick={resume}
             variant="outline"
             className="rounded-full border-blue-200 dark:border-blue-800 text-blue-600 dark:text-blue-400"
@@ -243,7 +243,7 @@ export function TTSPlayer({ voiceSettings, environmentSettings }: TTSPlayerProps
           </Button>
         )}
 
-        <Button
+        <Button type="button"
           onClick={stop}
           variant="outline"
           disabled={!isPlaying && progress === 0}
@@ -253,11 +253,11 @@ export function TTSPlayer({ voiceSettings, environmentSettings }: TTSPlayerProps
           Stop
         </Button>
 
-        <Button onClick={toggleMute} variant="ghost" size="icon" className="rounded-full h-9 w-9">
+        <Button type="button" onClick={toggleMute} variant="ghost" size="icon" className="rounded-full h-9 w-9">
           {isMuted ? <VolumeX className="h-4 w-4" /> : <Volume2 className="h-4 w-4" />}
         </Button>
 
-        <Button
+        <Button type="button"
           onClick={toggleListening}
           variant={isListening ? "default" : "outline"}
           size="icon"
