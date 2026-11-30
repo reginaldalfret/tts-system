@@ -135,7 +135,7 @@ export function NoiseDetector({ settings, onChange }: NoiseDetectorProps) {
           <Label htmlFor="adapt-to-noise">Adapt to noise level</Label>
         </div>
 
-        <Button
+        <Button type="button"
           onClick={isListening ? stopListening : startListening}
           variant={isListening ? "default" : "outline"}
           size="sm"
