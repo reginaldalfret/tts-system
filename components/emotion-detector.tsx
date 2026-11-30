@@ -216,7 +216,7 @@ export function EmotionDetector({ onEmotionDetected }: EmotionDetectorProps) {
                 <p className="text-gray-600 dark:text-gray-300 mb-4">
                   Enable your camera to detect emotions and enhance your TTS experience.
                 </p>
-                <Button
+                <Button type="button"
                   onClick={startDetection}
                   className="bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700"
                 >
@@ -238,7 +238,7 @@ export function EmotionDetector({ onEmotionDetected }: EmotionDetectorProps) {
                 {currentEmotion}
               </p>
             </div>
-            <Button variant="outline" size="icon" onClick={stopDetection} className="rounded-full h-10 w-10">
+            <Button type="button" variant="outline" size="icon" onClick={stopDetection} className="rounded-full h-10 w-10">
               <RefreshCw className="h-4 w-4" />
             </Button>
           </div>
