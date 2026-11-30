@@ -201,7 +201,7 @@ const CarouselPrevious = React.forwardRef<
   const { orientation, scrollPrev, canScrollPrev } = useCarousel()
 
   return (
-    <Button
+    <Button type="button"
       ref={ref}
       variant={variant}
       size={size}
@@ -230,7 +230,7 @@ const CarouselNext = React.forwardRef<
   const { orientation, scrollNext, canScrollNext } = useCarousel()
 
   return (
-    <Button
+    <Button type="button"
       ref={ref}
       variant={variant}
       size={size}
