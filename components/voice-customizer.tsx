@@ -35,10 +35,10 @@ export function VoiceCustomizer({ settings, onChange }: VoiceCustomizerProps) {
       loadVoices()
 
       // Some browsers need this event
-      window.speechSynthesis.onvoiceschanged = loadVoices
+      window.speechSynthesis.addEventListener("voiceschanged", loadVoices)
 
       return () => {
-        window.speechSynthesis.onvoiceschanged = null
+        window.speechSynthesis.removeEventListener("voiceschanged", loadVoices)
       }
     }
   }, [])
