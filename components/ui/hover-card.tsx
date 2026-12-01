@@ -1,3 +1,4 @@
+/** Preview card displayed on hover/focus via Radix HoverCard. */
 "use client"
 
 import * as React from "react"
