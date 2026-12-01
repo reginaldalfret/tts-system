@@ -1,3 +1,4 @@
+/** Styled text input primitive forwarding refs and native input props. */
 import * as React from "react"
 
 import { cn } from "@/lib/utils"
