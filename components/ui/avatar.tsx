@@ -1,3 +1,4 @@
+/** User avatar image container with automatic fallback support. */
 "use client"
 
 import * as React from "react"
