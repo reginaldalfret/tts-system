@@ -44,7 +44,7 @@ export default function Home() {
       <div className="container mx-auto py-8 px-4">
         <div className="text-center mb-10">
           <div className="inline-flex items-center justify-center p-2 bg-purple-100 dark:bg-purple-900/30 rounded-full mb-4">
-            <Sparkles className="h-6 w-6 text-purple-600 dark:text-purple-400" />
+            <Sparkles className="h-6 w-6 text-purple-600 dark:text-purple-400" aria-hidden="true" />
           </div>
           <h1 className="text-5xl font-bold mb-2 bg-clip-text text-transparent bg-gradient-to-r from-purple-600 via-pink-600 to-blue-600">
             Advanced TTS System
