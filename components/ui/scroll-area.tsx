@@ -1,3 +1,4 @@
+/** Custom-styled scrollable viewport built on Radix ScrollArea. */
 "use client"
 
 import * as React from "react"
