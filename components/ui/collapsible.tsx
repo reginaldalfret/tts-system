@@ -1,3 +1,4 @@
+/** Expandable/collapsible content container built on Radix Collapsible. */
 "use client"
 
 import * as CollapsiblePrimitive from "@radix-ui/react-collapsible"
