@@ -1,3 +1,4 @@
+/** Accessible form field primitives integrated with react-hook-form. */
 "use client"
 
 import * as React from "react"
