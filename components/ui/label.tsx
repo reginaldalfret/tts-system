@@ -1,3 +1,4 @@
+/** Accessible form label built on Radix Label. */
 "use client"
 
 import * as React from "react"
