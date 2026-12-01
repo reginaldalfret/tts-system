@@ -1,3 +1,4 @@
+/** Callout banner component for status, info, and error messages. */
 import * as React from "react"
 import { cva, type VariantProps } from "class-variance-authority"
 
