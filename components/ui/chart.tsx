@@ -1,3 +1,4 @@
+/** Responsive Recharts wrapper with theme-aware CSS variables. */
 "use client"
 
 import * as React from "react"
