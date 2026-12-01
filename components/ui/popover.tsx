@@ -1,3 +1,4 @@
+/** Floating popover container anchored to a trigger element. */
 "use client"
 
 import * as React from "react"
