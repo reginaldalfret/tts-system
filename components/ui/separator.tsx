@@ -1,3 +1,4 @@
+/** Visual or semantic divider built on Radix Separator. */
 "use client"
 
 import * as React from "react"
