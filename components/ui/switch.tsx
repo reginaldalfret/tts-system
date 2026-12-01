@@ -1,3 +1,4 @@
+/** Toggle switch control built on Radix Switch. */
 "use client"
 
 import * as React from "react"
