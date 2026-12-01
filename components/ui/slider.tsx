@@ -1,3 +1,4 @@
+/** Range slider input built on Radix Slider. */
 "use client"
 
 import * as React from "react"
