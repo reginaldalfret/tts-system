@@ -1,3 +1,4 @@
+/** Accessible modal confirmation dialog built on Radix AlertDialog. */
 "use client"
 
 import * as React from "react"
