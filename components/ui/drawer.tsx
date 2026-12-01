@@ -1,3 +1,4 @@
+/** Slide-over drawer panel built on Vaul. */
 "use client"
 
 import * as React from "react"
