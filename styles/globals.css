@@ -1,3 +1,4 @@
+/** Shared global CSS variables and base typography rules. */
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
