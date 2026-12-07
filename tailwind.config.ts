@@ -1,3 +1,4 @@
+/** Tailwind CSS theme, palette, and plugin configuration. */
 import type { Config } from "tailwindcss"
 
 const config: Config = {
