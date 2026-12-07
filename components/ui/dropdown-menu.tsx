@@ -1,5 +1,6 @@
 "use client"
 
+/** Dropdown action menu built on Radix DropdownMenu. */
 import * as React from "react"
 import * as DropdownMenuPrimitive from "@radix-ui/react-dropdown-menu"
 import { Check, ChevronRight, Circle } from "lucide-react"
