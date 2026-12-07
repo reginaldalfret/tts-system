@@ -1,5 +1,6 @@
 "use client"
 
+/** Accessible carousel slider component built on Embla Carousel. */
 import * as React from "react"
 import useEmblaCarousel, {
   type UseEmblaCarouselType,
