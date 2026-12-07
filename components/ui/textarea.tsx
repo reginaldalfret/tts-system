@@ -1,3 +1,4 @@
+/** Styled multi-line textarea input primitive. */
 import * as React from "react"
 
 import { cn } from "@/lib/utils"
