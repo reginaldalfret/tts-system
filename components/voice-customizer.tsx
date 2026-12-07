@@ -1,5 +1,6 @@
 "use client"
 
+/** Voice selection, rate, pitch, volume, and emotion customization panel. */
 import { Slider } from "@/components/ui/slider"
 import { Label } from "@/components/ui/label"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
