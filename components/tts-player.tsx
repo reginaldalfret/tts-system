@@ -1,5 +1,6 @@
 "use client"
 
+/** Web Speech API text-to-speech playback controller component. */
 import { useState, useRef, useEffect } from "react"
 import { Button } from "@/components/ui/button"
 import { Textarea } from "@/components/ui/textarea"
