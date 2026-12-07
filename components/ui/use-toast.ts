@@ -1,5 +1,6 @@
 "use client"
 
+/** Toast state management hook and reducer. */
 // Inspired by react-hot-toast library
 import * as React from "react"
 
