@@ -1,3 +1,4 @@
+/** Responsive mobile viewport detection hook re-export. */
 import * as React from "react"
 
 const MOBILE_BREAKPOINT = 768
