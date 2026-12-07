@@ -1,5 +1,6 @@
 "use client"
 
+/** Webcam/gesture control panel for hands-free TTS playback. */
 import { useState, useRef, useEffect } from "react"
 import { Button } from "@/components/ui/button"
 import { Switch } from "@/components/ui/switch"
