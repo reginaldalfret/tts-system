@@ -1,3 +1,4 @@
+/** Next.js framework configuration for builds and assets. */
 let userConfig = undefined
 try {
   userConfig = await import('./v0-user-next.config')
