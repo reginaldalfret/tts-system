@@ -1,5 +1,6 @@
 "use client"
 
+/** One-time passcode segmented input built on input-otp. */
 import * as React from "react"
 import { OTPInput, OTPInputContext } from "input-otp"
 import { Dot } from "lucide-react"
