@@ -1,5 +1,6 @@
 "use client"
 
+/** Accessible tabbed interface built on Radix Tabs. */
 import * as React from "react"
 import * as TabsPrimitive from "@radix-ui/react-tabs"
 
