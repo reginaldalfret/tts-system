@@ -1,5 +1,6 @@
 "use client"
 
+/** Toast viewport renderer consuming useToast state. */
 import { useToast } from "@/hooks/use-toast"
 import {
   Toast,
