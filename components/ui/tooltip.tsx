@@ -1,5 +1,6 @@
 "use client"
 
+/** Accessible hover/focus tooltip built on Radix Tooltip. */
 import * as React from "react"
 import * as TooltipPrimitive from "@radix-ui/react-tooltip"
 
