@@ -1,5 +1,6 @@
 'use client'
 
+/** Next-themes provider wrapper enabling dark/light theme switching. */
 import * as React from 'react'
 import {
   ThemeProvider as NextThemesProvider,
