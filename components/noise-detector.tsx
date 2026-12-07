@@ -1,5 +1,6 @@
 "use client"
 
+/** Ambient noise level detector adjusting TTS volume and clarity. */
 import { useState, useRef, useEffect } from "react"
 import { Button } from "@/components/ui/button"
 import { Switch } from "@/components/ui/switch"
